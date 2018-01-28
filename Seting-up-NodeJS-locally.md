@@ -2,7 +2,7 @@
 2) Run downloaded installer to install NodeJS. This will also install npm package manager.
 3) Check if node installed properly by runing node --version in cmd.
 4) Download ruby from [here](https://rubyinstaller.org/downloads/) (needed for sass) and install it.
-Make sure to select "Add Ruby extensions to your PATH". Skip installion of MSYS2 at the end.
+Make sure to select "Add Ruby executables to your PATH". Skip installion of MSYS2 at the end.
 5) Install SASS -> open cmd as administrator. Navigate to front end project. Run gem install sass.
 If you get error message `Error installing sass:
         The last version of ffi (< 2, >= 0.5.0) to support your Ruby & RubyGems was 1.9.18. Try installing it with `gem install ffi -v 1.9.18` and then running the current command again
